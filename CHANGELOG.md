@@ -1,3 +1,7 @@
+## 2.0.1
+
+- Documentation: complete README rewrite with examples and API reference.
+
 ## 2.0.0
 
 A rewrite focused on correctness, plus new features. The 1.x method
