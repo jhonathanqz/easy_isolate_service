@@ -1,12 +1,7 @@
-library easy_isolate_service;
+/// Legacy entry point, kept for compatibility with 1.x.
+///
+/// Prefer `package:easy_isolate_service/easy_isolate_service.dart`, which
+/// exports exactly the same API.
+library;
 
-import 'src/service/isolate_service_impl.dart';
-
-class IsolateService {
-  static IsolateServiceImpl? _isolateService;
-
-  static IsolateServiceImpl get instance {
-    _isolateService ??= IsolateServiceImpl();
-    return _isolateService!;
-  }
-}
+export 'easy_isolate_service.dart';
